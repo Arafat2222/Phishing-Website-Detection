@@ -3,7 +3,7 @@
 Code for the manuscript *"Beyond a Single Benchmark …"* (under double-blind review).
 The study tests whether phishing detectors trained on one public dataset still work on others, shows a URL shortcut in PhiUSIIL, and trains a URL-only warning model that is checked on a newer outside test set.
 
-> **Anonymous version.** Author names and links are removed for review and will be added after the review.
+> **Doi.**: https://map.researchcommons.org/mjcs/vol6/iss1/5/.
 
 ---
 
@@ -178,6 +178,7 @@ Code: MIT License. The datasets keep their own licenses; see each source.
   volume={6},
   number={1},
   pages={62--80},
-  year={2026}
+  year={2026},
+  doi = {https://map.researchcommons.org/mjcs/vol6/iss1/5/}
 }
 ```
