@@ -71,7 +71,7 @@ Cleaning: URLs are put in a standard form (NFKC; scheme, leading `www.` and trai
 3. **Save Version → Save & Run All (Commit)**. The run continues if the browser is closed.
 4. Download the zip from the **Output** tab: `revision_results/revision_outputs.zip` or `url_guard_results.zip`.
 
-Run time on a Kaggle CPU: about 4–5 h for `Revision_Experiments.ipynb`. Both notebooks save each finished fold in `ckpt/`; if a run stops, attach the old output folder and run again, and finished folds are skipped.
+
 
 ### Google Colab
 
