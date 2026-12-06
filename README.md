@@ -171,11 +171,13 @@ Code: MIT License. The datasets keep their own licenses; see each source.
 ## Citation
 
 ```bibtex
-@article{anonymous2026beyond,
-  title   = {Beyond a Single Benchmark: ...},
-  author  = {Anonymous},
-  journal = {Mesopotamian Journal of Cybersecurity},
-  year    = {2026},
-  note    = {Under review}
+@article{kabir2026beyond,
+  title={Beyond a Single Benchmark: A Multi-Dataset Evaluation of Machine Learning Classifiers for Phishing Website Detection},
+  author={Kabir, Md Arafat and Afrin, Suriya Islam and Munna, Munna and Amin, Shekh Md Shanjid and Hossain, Delowar},
+  journal={Mesopotamian Journal of CyberSecurity},
+  volume={6},
+  number={1},
+  pages={62--80},
+  year={2026}
 }
 ```
